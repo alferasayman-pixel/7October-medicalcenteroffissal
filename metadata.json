@@ -1,0 +1,6 @@
+{
+  "name": "مركز 7 أكتوبر الطبي",
+  "description": "تطبيق متكامل لمركز 7 أكتوبر الطبي لحجز المواعيد والاستشارات الطبية وتصفح التخصصات والأطباء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
